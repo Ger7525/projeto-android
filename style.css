@@ -124,6 +124,9 @@ main a:hover{
 .img{
   text-align: center;
 }
+picture{
+  text-align: center;
+}
 .pequena{
   max-width: 350px;
   margin: auto;
